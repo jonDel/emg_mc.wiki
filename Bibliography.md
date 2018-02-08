@@ -15,3 +15,18 @@
 7 - Combined influence of forearm orientation and muscular contraction on EMG pattern recognition - https://www.sciencedirect.com/science/article/pii/S0957417416302561
 
 8 - Exploiting Accelerometers to Improve Movement Classification for Prosthetics - http://publications.idiap.ch/downloads/papers/2013/Gijsberts_ICORR_2013.pdf
+
+9 - Analysis of the repeatability of grasp recognition for hand robotic prosthesis control based on sEMG data - http://publications.hevs.ch/index.php/publications/show/2250
+
+10 - Comparison of Six Electromyography Acquisition Setups on Hand Movement Classification Tasks - http://publications.hevs.ch/index.php/attachments/single/1204
+
+11 - Clinical Parameter Effect on the Capability to Control Myoelectric Robotic Prosthetic Hands  - http://publications.hevs.ch/index.php/attachments/single/1015
+
+12 - Deep learning with convolutional neural networks: a resource for the control of robotic prosthetic hands via electromyography - http://publications.hevs.ch/index.php/attachments/single/1048
+
+13 - From NinaPro to MeganePro towards the natural control of myoelectric prosthetic hands - http://publications.hevs.ch/index.php/attachments/single/1030
+
+14 - Advancements towards non invasive, naturally controlled robotic hand prostheses - http://publications.hevs.ch/index.php/attachments/single/829
+
+15 - Control Capabilities of Myoelectric Robotic Prostheses by Hand Amputees: A Scientific Research and Market Overview - http://publications.hevs.ch/index.php/attachments/single/995
+
