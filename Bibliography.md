@@ -38,3 +38,5 @@ Proprioceptive Information - https://pdfs.semanticscholar.org/64e4/698acfbc9aa1a
 18 - Design and perceptibility of a wearable haptic device using low-frequency stimulations on the forearm - https://www.researchgate.net/profile/Andrew_Erwin2/publication/271548083_Design_and_perceptibility_of_a_wearable_haptic_device_using_low-frequency_stimulations_on_the_forearm/links/591cce070f7e9b642814c367/Design-and-perceptibility-of-a-wearable-haptic-device-using-low-frequency-stimulations-on-the-forearm.pdf
 
 19 - Assessment of Myoelectric Controller Performance and Kinematic Behavior of a Novel Soft Synergy-Inspired Robotic Hand for Prosthetic Applications - https://www.frontiersin.org/articles/10.3389/fnbot.2016.00011/full
+
+20 - The SoftHand Pro-H A Hybrid Body-Controlled, Electrically Powered Hand Prosthesis for Daily Living and Working http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8110634
