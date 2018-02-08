@@ -11,3 +11,5 @@
 5 - EMG Pattern Classification to Control a Hand Orthosis for Functional Grasp Assistance after Stroke - https://arxiv.org/pdf/1802.00373.pdf
 
 6 - Repeatability of grasp recognition for robotic hand prosthesis control based on sEMG data - http://publications.hevs.ch/index.php/attachments/single/1135
+
+7 - Exploiting Accelerometers to Improve Movement Classification for Prosthetics - http://publications.idiap.ch/downloads/papers/2013/Gijsberts_ICORR_2013.pdf
