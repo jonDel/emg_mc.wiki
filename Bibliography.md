@@ -30,3 +30,9 @@
 
 15 - Control Capabilities of Myoelectric Robotic Prostheses by Hand Amputees: A Scientific Research and Market Overview - http://publications.hevs.ch/index.php/attachments/single/995
 
+16 - Combining Vibrotactile Feedback with Volitional Myoelectric Control for Robotic Transtibial Prostheses - https://www.frontiersin.org/articles/10.3389/fnbot.2016.00008/full
+
+17 - Comparison of Skin Stretch and Vibrotactile Stimulation for Feedback of
+Proprioceptive Information - https://pdfs.semanticscholar.org/64e4/698acfbc9aa1a08460897e14c91e3520a025.pdf
+
+18 - Design and perceptibility of a wearable haptic device using low-frequency stimulations on the forearm - https://www.researchgate.net/profile/Andrew_Erwin2/publication/271548083_Design_and_perceptibility_of_a_wearable_haptic_device_using_low-frequency_stimulations_on_the_forearm/links/591cce070f7e9b642814c367/Design-and-perceptibility-of-a-wearable-haptic-device-using-low-frequency-stimulations-on-the-forearm.pdf
