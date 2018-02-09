@@ -14,7 +14,7 @@
 
 7 - Combined influence of forearm orientation and muscular contraction on EMG pattern recognition - https://www.sciencedirect.com/science/article/pii/S0957417416302561
 
-8 - Exploiting Accelerometers to Improve Movement Classification for Prosthetics - http://publications.idiap.ch/downloads/papers/2013/Gijsberts_ICORR_2013.pdfhttps://www.frontiersin.org/articles/10.3389/fnbot.2016.00011/full
+8 - Exploiting Accelerometers to Improve Movement Classification for Prosthetics - http://publications.idiap.ch/downloads/papers/2013/Gijsberts_ICORR_2013.pdf
 
 9 - Analysis of the repeatability of grasp recognition for hand robotic prosthesis control based on sEMG data - http://publications.hevs.ch/index.php/publications/show/2250
 
