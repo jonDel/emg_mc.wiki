@@ -1,0 +1,1 @@
+The aquisition will be done using myoware sensors and arduino uno.
