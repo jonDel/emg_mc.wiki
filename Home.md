@@ -8,6 +8,6 @@ This is an attempt to produce reliable machine learning techniques for classifyi
 
 ### [Datasets](Datasets)
 
-### [Signals Aquisition](Aquisition)
+### [Signals Acquisition](Acquisition)
 
 ### [Resources](Resources)
