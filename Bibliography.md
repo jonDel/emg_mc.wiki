@@ -40,3 +40,7 @@ Proprioceptive Information - https://pdfs.semanticscholar.org/64e4/698acfbc9aa1a
 19 - Assessment of Myoelectric Controller Performance and Kinematic Behavior of a Novel Soft Synergy-Inspired Robotic Hand for Prosthetic Applications - https://www.frontiersin.org/articles/10.3389/fnbot.2016.00011/full
 
 20 - The SoftHand Pro-H A Hybrid Body-Controlled, Electrically Powered Hand Prosthesis for Daily Living and Working http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8110634
+
+21 - Improved prosthetic hand control with concurrent use of myoelectric and inertial measurements - https://jneuroengrehab.biomedcentral.com/articles/10.1186/s12984-017-0284-4
+
+22 - Gesture recognition method based on a single-channel sEMG envelope signal - https://jwcn-eurasipjournals.springeropen.com/articles/10.1186/s13638-018-1046-0
